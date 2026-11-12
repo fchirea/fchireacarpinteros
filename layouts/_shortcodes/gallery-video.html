@@ -1,0 +1,63 @@
+{{- /*
+  Video item for a gallery.
+  @param {string} src      Video file: page resource, assets/, static/, or remote URL. Required.
+  @param {string} poster   Optional preview image shown before the video loads.
+  @param {string} caption  Optional caption under the video.
+  @param {string} span     Mosaic span hint: "wide", "tall" or "large".
+  @param {string} controls Set to "true" to show player controls.
+*/ -}}
+{{- $src := .Get "src" | default (.Get 0) -}}
+{{- if not $src -}}
+  {{- errorf "gallery-video: %q is missing required 'src' parameter" .Position -}}
+{{- end -}}
+
+{{- $caption := .Get "caption" -}}
+{{- $poster := .Get "poster" -}}
+{{- $span := .Get "span" -}}
+{{- $controls := eq (.Get "controls") "true" -}}
+
+{{- /* Resolve the video URL */ -}}
+{{- $url := $src -}}
+{{- if not (or (strings.Contains $src "://") (strings.HasPrefix $src "//")) -}}
+  {{- with or ($.Page.Resources.Get $src) (resources.Get $src) -}}
+    {{- $url = .RelPermalink -}}
+  {{- else -}}
+    {{- $url = relURL (strings.TrimPrefix "/" $src) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Resolve the poster URL, if any */ -}}
+{{- $posterURL := "" -}}
+{{- with $poster -}}
+  {{- $posterURL = . -}}
+  {{- if not (or (strings.Contains . "://") (strings.HasPrefix . "//")) -}}
+    {{- with or ($.Page.Resources.Get .) (resources.Get .) -}}
+      {{- $posterURL = .RelPermalink -}}
+    {{- else -}}
+      {{- $posterURL = relURL (strings.TrimPrefix "/" $poster) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Pick the MIME type from the extension */ -}}
+{{- $types := dict ".webm" "video/webm" ".mp4" "video/mp4" ".ogv" "video/ogg" -}}
+{{- $type := index $types (lower (path.Ext $src)) | default "video/webm" -}}
+
+{{- $spanClass := "" -}}
+{{- with $span -}}
+  {{- if in (slice "wide" "tall" "large") . -}}
+    {{- $spanClass = printf " hextra-gallery__item--%s" . -}}
+  {{- end -}}
+{{- end -}}
+
+<figure class="hextra-gallery__item{{ $spanClass }}">
+  <video
+    class="hextra-gallery__video"
+    muted loop playsinline preload="metadata"
+    {{- if $controls }} controls{{ else }} autoplay{{ end -}}
+    {{- with $posterURL }} poster="{{ . | safeURL }}"{{ end }}
+  >
+    <source src="{{ $url | safeURL }}" type="{{ $type }}">
+  </video>
+  {{- with $caption }}<figcaption class="hextra-gallery__caption">{{ . | markdownify }}</figcaption>{{ end -}}
+</figure>

@@ -50,7 +50,7 @@ Integración de sistemas adicionales para mejorar la comodidad y el uso diario.
 ### Personalización estética
 Cada instalación se fabrica con las opciones de color y acabado que mejor se integren en el entorno.
 
-{{< cards cols="2" >}}
+{{< cards >}}
   {{< card 
     title="Colores y acabados" 
     image="/images/acabado_madera.webp"

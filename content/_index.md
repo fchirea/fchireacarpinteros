@@ -5,12 +5,6 @@ description: "Más de 20 años fabricando e instalando ventanas, puertas y cerra
 layout: "hextra-home"
 ---
 
-{{< hextra/hero-container
-  image="principal_03.png"
-  imageTitle="Carpintería de Aluminio"
-  imageWidth="300"
->}}
-
 {{< hextra/hero-headline >}}
   Carpintería de Aluminio
 {{< /hextra/hero-headline >}}
@@ -18,20 +12,31 @@ layout: "hextra-home"
 <br>
 
 {{< hextra/hero-subtitle >}}
-  Fabricamos e instalamos ventanas, puertas y cerramientos de aluminio. Soluciones adaptadas a cada obra en Coslada y alrededores.
+  Fabricamos e instalamos ventanas, puertas y cerramientos de aluminio. 
+    <br>
+  Soluciones adaptadas a cada obra en Coslada y alrededores.
 {{< /hextra/hero-subtitle >}}
 
 <br>
 
 {{< hextra/hero-button text="Contacto" link="contacto" >}}
-{{< hextra/hero-badge style="padding: 13px 12px; font-size: .875rem;" link="servicios" >}}
+{{< hextra/hero-badge style="padding: 13px 20px; font-size: .875rem;" link="servicios" >}}
   Servicios
 {{< /hextra/hero-badge >}}
-{{< hextra/hero-badge style="padding: 13px 12px; font-size: .875rem;" link="proyectos" >}}
+{{< hextra/hero-badge style="padding: 13px 20px; font-size: .875rem;" link="proyectos" >}}
   Proyectos
 {{< /hextra/hero-badge >}}
 
-{{< /hextra/hero-container >}}
+<br>
+
+{{< image-slider >}}
+/images/cerramiento_03.webp
+/images/puerta_01.webp
+/images/cerramiento_08.webp
+/images/lucernario_01.webp
+/images/cerramiento_06.webp
+/images/cerramiento_05.webp
+{{< /image-slider >}}
 
 <br>
 

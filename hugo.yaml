@@ -15,7 +15,6 @@ markup:
       unsafe: true
 
 params:
-  seoTitle: Carpintería Aluminio FChirea
   theme:
     # light | dark | system
     default: system
@@ -48,6 +47,9 @@ menu:
     - name: Proyectos
       pageRef: proyectos
       weight: 3
+    - name: Proveedores
+      pageRef: proveedores
+      weight: 4
     - name: Contacto
       pageRef: contacto
       weight: 5
