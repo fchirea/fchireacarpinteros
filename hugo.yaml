@@ -41,8 +41,8 @@ menu:
     - name: Nosotros
       pageRef: _index
       weight: 1
-    - name: Servicios
-      pageRef: servicios
+    - name: Productos
+      pageRef: productos
       weight: 2
     - name: Proyectos
       pageRef: proyectos
@@ -50,6 +50,9 @@ menu:
     - name: Contacto
       pageRef: contacto
       weight: 5
+#    - name: Search
+#      params:
+#        type: search
 #    - name: Theme Toggle
 #      params:
 #        type: theme-toggle

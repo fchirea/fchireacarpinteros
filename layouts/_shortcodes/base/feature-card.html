@@ -1,0 +1,68 @@
+{{- /*
+Tarjeta.
+
+@param {string} title Título.
+@param {string} subtitle Descripción.
+@param {string} class Clases adicionales.
+@param {string} image Imagen.
+@param {string} imageClass Clases de la imagen.
+@param {string} style Estilo CSS adicional.
+@param {string} icon Icono de Hextra.
+@param {string} link Destino.
+@param {string} imageStyle Estilo de la imagen o del vídeo.
+@param {string} video Vídeo en bucle, sin sonido (en lugar de la imagen).
+
+@example {{< base/feature-card title="Puertas" link="puertas" image="/images/puerta.webp" >}}
+*/ -}}
+
+{{- $title := .Get "title" -}}
+{{- $subtitle := .Get "subtitle" -}}
+{{- $class := .Get "class" -}}
+{{- $image := .Get "image" -}}
+{{- $imageClass := .Get "imageClass" -}}
+{{- $style := .Get "style" -}}
+{{- $icon := .Get "icon" -}}
+{{- $link := .Get "link" -}}
+{{- $imageStyle := .Get "imageStyle" -}}
+{{- $video := .Get "video" -}}
+
+{{- $external := hasPrefix $link "http" -}}
+{{- $href := cond (hasPrefix $link "/") (relURL (strings.TrimPrefix "/" $link)) $link -}}
+{{- /* Igual que las tarjetas de Hextra: busca en la página y en assets/, y si no, en static/. */ -}}
+{{- if and $image (not (urls.Parse $image).Scheme) -}}
+  {{- with or (.Page.Resources.Get $image) (resources.Get $image) -}}
+    {{- if ne .MediaType.SubType "svg" -}}
+      {{- $image = (.Process "resize 800x webp q80").RelPermalink -}}
+    {{- else -}}
+      {{- $image = .RelPermalink -}}
+    {{- end -}}
+  {{- else -}}
+    {{- if hasPrefix $image "/" -}}
+      {{- $image = relURL (strings.TrimPrefix "/" $image) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if hasPrefix $video "/" -}}
+  {{- $video = relURL (strings.TrimPrefix "/" $video) -}}
+{{- end -}}
+
+<a{{ if $link }} href="{{ $href }}"{{ end }}{{ if $external }} target="_blank" rel="noreferrer"{{ end }}{{ with $style }} style="{{ . | safeCSS }}"{{ end }} class="{{ with $class }}{{ . }} {{ end }}base-tarjeta not-prose">
+  {{- if $video }}
+  <div class="base-tarjeta-imagen">
+    <video src="{{ $video }}" class="{{ $imageClass }}"{{ with $imageStyle }} style="{{ . | safeCSS }}"{{ end }}{{ with $image }} poster="{{ . }}"{{ end }} aria-label="{{ $title }}" autoplay muted loop playsinline></video>
+  </div>
+  {{- else if $image }}
+  <div class="base-tarjeta-imagen">
+    <img src="{{ $image }}" class="{{ $imageClass }}"{{ with $imageStyle }} style="{{ . | safeCSS }}"{{ end }} alt="{{ $title }}" loading="lazy" />
+  </div>
+  {{- end }}
+  <div class="base-tarjeta-texto">
+    <h3>
+      {{- with $icon }}<span class="base-icono">{{ partial "utils/icon.html" (dict "name" . "attributes" "height=1.25rem") }}</span>{{ end -}}
+      <span>{{ $title }}</span>
+    </h3>
+    {{- with $subtitle }}
+    <p>{{ . | markdownify }}</p>
+    {{- end }}
+  </div>
+</a>

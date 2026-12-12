@@ -1,0 +1,14 @@
+{{- /*
+Titular principal.
+
+@param {string} style Estilo CSS adicional.
+
+@example {{< base/hero-headline >}}Título{{< /base/hero-headline >}}
+*/ -}}
+
+{{- $style := .Get "style" -}}
+
+{{- /* La etiqueta de apertura va en una sola línea: anidado, un ">" suelto se interpreta como cita. */ -}}
+<h1 class="not-prose base-titular"{{ with $style }} style="{{ . | safeCSS }}"{{ end }}>
+  {{ .Inner | markdownify }}
+</h1>

@@ -1,0 +1,17 @@
+{{- /*
+Etiqueta, opcionalmente enlazada.
+
+@param {string} link Destino.
+@param {string} class Clases adicionales.
+@param {string} style Estilo CSS adicional.
+*/ -}}
+
+{{- $link := .Get "link" -}}
+{{- $external := hasPrefix $link "http" -}}
+{{- $href := cond (hasPrefix $link "/") (relURL (strings.TrimPrefix "/" $link)) $link -}}
+{{- $class := .Get "class" -}}
+{{- $style := .Get "style" -}}
+
+<a{{ if $link }} href="{{ $href }}"{{ end }} class="{{ with $class }}{{ . }} {{ end }}not-prose base-etiqueta"{{ with $style }} style="{{ . | safeCSS }}"{{ end }}{{ if $external }} target="_blank" rel="noreferrer"{{ end }}>
+  {{ .Inner | markdownify }}
+</a>

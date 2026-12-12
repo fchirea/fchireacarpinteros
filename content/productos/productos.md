@@ -1,13 +1,11 @@
 ---
-title: "Servicios"
+title: Productos
 draft: false
-description: "Ventanas, puertas y cerramientos de aluminio a medida para viviendas, pequeñas oficinas y comercios. Fabricación, montaje y reparación."
+cascade:
+  type: docs
 ---
 
-## Nuestros trabajos
-Fabricamos e instalamos ventanas, puertas, cerramientos y lucernarios de aluminio a medida, adaptando perfiles, herrajes y acabados al hueco y al uso previsto. Cada proyecto se fabrica en nuestro taller con materiales certificados.
-
-### Productos
+### Carpintería
 {{< cards >}}
   {{< card 
     title="Ventanas" 
@@ -78,11 +76,3 @@ Soluciones para mejorar el confort, la durabilidad y la eficiencia energética.
     subtitle="Vidrios de control solar, acústicos, de baja emisividad o laminados de seguridad." 
   >}}
 {{< /cards >}}
-
-## Cómo trabajamos
-Tomamos medidas en obra o en domicilio, proponemos alternativas y fabricamos en taller con control directo del proceso. Coordinamos un montaje cuidadoso y revisamos el funcionamiento antes de la entrega. Atendemos la posventa y realizamos reparaciones o ajustes cuando hace falta, sin coste adicional en los trabajos realizados por nosotros.
-
-## Clientes y garantía
-Trabajamos para particulares, constructores, reformistas y arquitectos en todo tipo de obras: viviendas, oficinas, escaparates y todo tipo de cerramientos. Utilizamos materiales certificados y proveedores reconocidos, cumpliendo con la normativa española y europea vigente.
-
-Si quieres, solicita una visita para medición o envíanos una foto: [Contacto](/contacto/).

@@ -1,0 +1,11 @@
+{{- /*
+Subtítulo.
+
+@param {string} style Estilo CSS adicional.
+*/ -}}
+
+{{- $style := .Get "style" -}}
+
+<p class="not-prose base-subtitulo"{{ with $style }} style="{{ . | safeCSS }}"{{ end }}>
+  {{ .Inner | markdownify }}
+</p>

@@ -1,10 +1,12 @@
 ---
 title: Proyectos
 draft: false
-width: "full"
+sidebar:
+  hide: true
+toc: false
 ---
 
-{{< gallery type="masonry">}}
+{{< gallery cols="4" type="masonry">}}
   {{< gallery-item src="/images/cerramiento_03.webp" >}}
   {{< gallery-item src="/images/cerramiento_08.webp"  >}}
   {{< gallery-item src="/images/cerramiento_06.webp" >}}

@@ -1,0 +1,13 @@
+{{- /*
+Encabezado de sección.
+
+@param {string} heading Nivel del encabezado (por defecto h2).
+@param {string} style Estilo CSS adicional.
+*/ -}}
+
+{{- $style := .Get "style" -}}
+{{- $heading := int (strings.TrimPrefix "h" (.Get "heading" | default "h2")) -}}
+
+<h{{ $heading }} class="not-prose base-seccion base-seccion-{{ $heading }}"{{ with $style }} style="{{ . | safeCSS }}"{{ end }}>
+  {{ .Inner | markdownify }}
+</h{{ $heading }}>

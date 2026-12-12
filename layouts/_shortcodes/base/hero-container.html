@@ -1,0 +1,44 @@
+{{- /*
+Contenedor con texto a la izquierda e imagen a la derecha.
+
+@param {string} class Clases adicionales.
+@param {string} image Imagen.
+@param {bool} imageCard Enmarcar la imagen (por defecto false).
+@param {string} imageClass Clases del enlace de la imagen.
+@param {string} imageLink Destino de la imagen.
+@param {string} imageStyle Estilo de la imagen.
+@param {string} imageTitle Texto alternativo.
+@param {int} imageWidth Ancho (por defecto 350).
+@param {int} imageHeight Alto (por defecto 350).
+@param {string} style Estilo CSS adicional.
+*/ -}}
+
+{{- $class := .Get "class" -}}
+{{- $image := .Get "image" -}}
+{{- $imageCard := .Get "imageCard" | default false -}}
+{{- $imageClass := .Get "imageClass" -}}
+{{- $imageLink := .Get "imageLink" -}}
+{{- $imageStyle := .Get "imageStyle" -}}
+{{- $imageTitle := .Get "imageTitle" -}}
+{{- $imageWidth := .Get "imageWidth" | default 350 -}}
+{{- $imageHeight := .Get "imageHeight" | default 350 -}}
+{{- $style := .Get "style" -}}
+
+{{- $external := hasPrefix $imageLink "http" -}}
+{{- $href := cond (hasPrefix $imageLink "/") (relURL (strings.TrimPrefix "/" $imageLink)) $imageLink -}}
+{{- if hasPrefix $image "/" -}}
+  {{- $image = relURL (strings.TrimPrefix "/" $image) -}}
+{{- end -}}
+
+<div class="{{ with $class }}{{ . }} {{ end }}base-portada not-prose"{{ with $style }} style="{{ . | safeCSS }}"{{ end }}>
+  <div>
+    {{ .Inner }}
+  </div>
+  {{- with $image }}
+  <div class="base-portada-imagen">
+    <a{{ if $imageLink }} href="{{ $href }}"{{ end }}{{ if $external }} target="_blank" rel="noreferrer"{{ end }}{{ with $imageStyle }} style="{{ . | safeCSS }}"{{ end }} class="{{ $imageClass }}{{ if $imageCard }} base-marco{{ end }}">
+      <img src="{{ . }}" width="{{ $imageWidth }}" height="{{ $imageHeight }}" alt="{{ $imageTitle }}" />
+    </a>
+  </div>
+  {{- end }}
+</div>

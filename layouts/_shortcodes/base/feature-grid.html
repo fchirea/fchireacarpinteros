@@ -1,0 +1,14 @@
+{{- /*
+Rejilla de tarjetas.
+
+@param {string} cols Número de columnas en escritorio (por defecto 3).
+@param {string} style Estilo CSS adicional.
+*/ -}}
+
+{{- $cols := .Get "cols" | default 3 -}}
+{{- $style := .Get "style" | default "" -}}
+{{- $css := printf "--base-cols: %v; %s" $cols $style -}}
+
+<div class="base-rejilla not-prose" style="{{ $css | safeCSS }}">
+  {{ .Inner }}
+</div>
