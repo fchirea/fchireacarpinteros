@@ -10,7 +10,7 @@ toc: false
 ---
 
 {{< base/feature-grid >}}
-  {{< base/feature-card link="abisagradas" title="Abisagradas" image="/images/serie_4800.webp" >}}
+  {{< base/feature-card link="abisagradas" title="Abisagradas" image="/images/ventana_01.webp" >}}
   {{< base/feature-card link="puertas" title="Puertas" image="/images/puerta_02.webp" >}}
   {{< base/feature-card link="correderas" title="Correderas" image="/images/cerramiento_08.webp" >}}
   {{< base/feature-card link="complementos" title="Complementos" subtitle="Mallorquinas, mosquiteras, persianas" image="/images/mosquitera_maqueta.webp" >}}

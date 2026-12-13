@@ -1,6 +1,6 @@
 ---
 title: Puertas
-weight: 3
+weight: 2
 draft: false
 sidebar:
   hide: true
