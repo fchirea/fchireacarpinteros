@@ -59,6 +59,8 @@
             {{- partial "utils/icon.html" (dict "name" .Params.icon "attributes" (printf "height=%d" $iconHeight)) -}}
             <span class="hx:sr-only">{{ or (T .Identifier) .Name | safeHTML }}</span>
           </a>
+        {{- else if eq .Params.type "button" -}}
+          <a class="base-boton base-nav-boton" href="{{ $link | safeURL }}">{{ or (T .Identifier) .Name | safeHTML }}</a>
         {{- end -}}
       {{- end -}}
     {{- end -}}

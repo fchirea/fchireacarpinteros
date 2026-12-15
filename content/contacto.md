@@ -2,20 +2,49 @@
 title: "Contacto"
 draft: false
 description: "Teléfono, correo y dirección. Solicita visita para medición y presupuesto sin compromiso."
-width: "full"
+layout: "hextra-home"
 ---
 
-*Solicita visita para medición y presupuesto sin compromiso o consulta cualquier cosa.*
 
+{{< base/hero-container >}}
+{{< base/hero-badge >}}
+  CONTACTO Y PRESUPUESTO
+{{< /base/hero-badge >}}
+<br>
+{{< base/hero-headline >}}
+  Cuéntanos su obra y le preparamos presupuesto sin compromiso
+{{< /base/hero-headline >}}
+<br>
+{{< base/hero-subtitle >}}
+  Envíenos planos, medidas o unas fotos. Solicite su presupuesto o consulte cualquier cosa.
+{{< /base/hero-subtitle >}}
+<br>
 {{< base/hero-button text="Escribir por email" link="mailto:administracion@fchireacarpinteros.com?subject=Solicitud%20de%20presupuesto" >}}
 {{< base/hero-button text="Escribir por Whatsapp" link="https://wa.me/34666390657" >}}
+{{< /base/hero-container >}}
+<br>
 
-**Email**  
-administracion@fchireacarpinteros.com  
-**Teléfono**  
-+34 666 39 06 57  
-**Dirección**  
-Av. de la Industria, 38, Nave 2B, Coslada 28823, Comunidad de Madrid  
+{{< band "var(--base-acento)">}}
+
+{{< base/feature-grid >}}
+  {{< base/feature-card
+    title="Teléfono"
+    subtitle="+34 666 39 06 57"
+    class="uniform-inverse"
+  >}}
+  {{< base/feature-card
+    title="Dirección"
+    subtitle="Av. de la Industria, 38, Nave 2B, Coslada 28823, Comunidad de Madrid"
+    class="uniform-inverse"
+  >}}
+  {{< base/feature-card
+    title="Email"
+    subtitle="administracion@fchireacarpinteros.com"
+    class="uniform-inverse"
+  >}}
+{{< /base/feature-grid >}}
+
+{{< /band >}}
 
 <br>
 

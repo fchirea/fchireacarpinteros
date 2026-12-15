@@ -7,7 +7,29 @@ cascade:
 sidebar:
   hide: true
 toc: false
+layout: "hextra-home"
 ---
+
+{{< base/hero-container >}}
+
+{{< base/hero-badge >}}
+  PRODUCTOS
+{{< /base/hero-badge >}}
+
+<br>
+
+{{< base/hero-headline >}}
+  Carpintería de aluminio a medida
+{{< /base/hero-headline >}}
+
+<br>
+
+{{< base/hero-subtitle >}}
+  Fabricamos con y sin rotura de puente térmico, en el color y acabado que necesite su proyecto.
+{{< /base/hero-subtitle >}}
+
+{{< /base/hero-container >}}
+<br>
 
 {{< base/feature-grid >}}
   {{< base/feature-card link="abisagradas" title="Abisagradas" image="/images/ventana_01.webp" >}}

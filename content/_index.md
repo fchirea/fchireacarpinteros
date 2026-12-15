@@ -23,14 +23,14 @@ layout: "hextra-home"
 <br>
 
 {{< base/hero-subtitle >}}
-  Negocio familiar. Medimos, fabricamos y montamos 
+  Medimos, fabricamos y montamos 
   ventanas, puertas y cerramientos de aluminio a medida, 
   desde el proyecto hasta la instalación.
 {{< /base/hero-subtitle >}}
 
 <br>
 
-{{< base/hero-button text="Contacto" link="contacto" >}}
+{{< base/hero-button text="Pedir Presupuesto" link="mailto:administracion@fchireacarpinteros.com?subject=Solicitud%20de%20presupuesto" >}}
 {{< base/hero-button text="Productos" link="productos" >}}
 {{< base/hero-button text="Proyectos" link="proyectos" >}}
 
@@ -60,8 +60,8 @@ layout: "hextra-home"
     class="uniform-inverse"
   >}}
   {{< base/feature-card
-    title="Fabricación propia"
-    subtitle="a medida, en nuestro taller"
+    title="Fabricación a medida"
+    subtitle="en nuestro taller"
     class="uniform-inverse"
   >}}
   {{< base/feature-card
@@ -70,8 +70,8 @@ layout: "hextra-home"
     class="uniform-inverse"
   >}}
   {{< base/feature-card
-    title="Clientes que repiten"
-    subtitle="y nos recomiendan"
+    title="5 a 15 días"
+    subtitle="laborales de plazo de entrega"
     class="uniform-inverse"
   >}}
 {{< /base/feature-grid >}}

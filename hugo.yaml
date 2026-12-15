@@ -39,7 +39,7 @@ params:
 menu:
   main:
     - name: Nosotros
-      pageRef: _index
+      url: /
       weight: 1
     - name: Productos
       pageRef: productos
@@ -50,6 +50,11 @@ menu:
     - name: Contacto
       pageRef: contacto
       weight: 5
+    - name: Pedir presupuesto
+      url: mailto:administracion@fchireacarpinteros.com
+      weight: 6
+      params:
+        type: button
 #    - name: Search
 #      params:
 #        type: search
