@@ -36,8 +36,8 @@ Contenedor con texto a la izquierda e imagen a la derecha.
   </div>
   {{- with $image }}
   <div class="base-portada-imagen">
-    <a{{ if $imageLink }} href="{{ $href }}"{{ end }}{{ if $external }} target="_blank" rel="noreferrer"{{ end }}{{ with $imageStyle }} style="{{ . | safeCSS }}"{{ end }} class="{{ $imageClass }}{{ if $imageCard }} base-marco{{ end }}">
-      <img src="{{ . }}" width="{{ $imageWidth }}" height="{{ $imageHeight }}" alt="{{ $imageTitle }}" />
+    <a{{ if $imageLink }} href="{{ $href }}"{{ end }}{{ if $external }} target="_blank" rel="noreferrer"{{ end }} class="{{ $imageClass }}{{ if $imageCard }} base-marco{{ end }}">
+      <img src="{{ . }}" width="{{ $imageWidth }}" height="{{ $imageHeight }}"{{ with $imageStyle }} style="{{ . | safeCSS }}"{{ end }} alt="{{ $imageTitle }}" />
     </a>
   </div>
   {{- end }}

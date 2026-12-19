@@ -9,33 +9,24 @@ layout: "hextra-home"
   image="/images/lucernario_01.webp"
   imageWidth="400"
 >}}
-
 {{< base/hero-badge >}}
   COSLADA · COMUNIDAD DE MADRID
 {{< /base/hero-badge >}}
-
 <br>
-
 {{< base/hero-headline >}}
   Una carpintería de aluminio, con más de 20 años en el oficio
 {{< /base/hero-headline >}}
-
 <br>
-
 {{< base/hero-subtitle >}}
   Medimos, fabricamos y montamos 
   ventanas, puertas y cerramientos de aluminio a medida, 
   desde el proyecto hasta la instalación.
 {{< /base/hero-subtitle >}}
-
 <br>
-
 {{< base/hero-button text="Pedir Presupuesto" link="mailto:administracion@fchireacarpinteros.com?subject=Solicitud%20de%20presupuesto" >}}
 {{< base/hero-button text="Productos" link="productos" >}}
 {{< base/hero-button text="Proyectos" link="proyectos" >}}
-
 <br>
-
 <br>
 {{< badge content="Presupuesto sin compromiso" icon="check" border=false >}}
 <br>
@@ -52,7 +43,6 @@ layout: "hextra-home"
 <!-- Info General -->
 
 {{< band "var(--base-acento)">}}
-
 {{< base/feature-grid cols="4" >}}
   {{< base/feature-card
     title="+20 años"
@@ -75,30 +65,22 @@ layout: "hextra-home"
     class="uniform-inverse"
   >}}
 {{< /base/feature-grid >}}
-
 <br>
-
 {{< /band >}}
 
 <!-- Sección de Servicios? -->
 
 <br>
-
 {{< base/hero-badge >}}
   SERVICIOS
 {{< /base/hero-badge >}}
-
 {{< base/hero-section >}}
   Del proyecto a la instalación, con un único equipo 
 {{< /base/hero-section >}}
-
 <br>
-
 Nos ocupamos de todo el proceso. Al ser un negocio familiar, tendréis un único 
 interlocutor desde la primera visita hasta el último remate.
-
 <br>
-
 {{< base/feature-grid cols="4" >}}
   {{< base/feature-card
     title="Estudio y proyecto"
@@ -121,56 +103,41 @@ interlocutor desde la primera visita hasta el último remate.
     subtitle="Desmontamos las ventanas y puertas antiguas y retiramos los restos, para que la sustitución se haga de una sola vez."
   >}}
 {{< /base/feature-grid >}}
-
 <br>
 
 <!-- Sección de PROYECTOS -->
 
-{{< band "#8888881a" >}}
-
+{{< band >}}
 {{< base/hero-badge >}}
   QUÉ HACEMOS
 {{< /base/hero-badge >}}
-
 {{< base/hero-section >}}
   Qué fabricamos e instalamos
 {{< /base/hero-section >}}
-
 <br>
-
 Trabajamos con particulares, arquitectos, reformistas y constructoras, en viviendas, locales y edificios.
-
 <br>
-
 {{< gallery cols="4" >}}
   {{< gallery-item src="/images/ventana_02.webp" caption="Ventanas" >}}
   {{< gallery-item src="/images/puerta_01.webp" caption="Puertas" >}}
   {{< gallery-item src="/images/cerramiento_06.webp" caption="Cerramientos" >}}
   {{< gallery-item src="/images/lucernario_01.webp" caption="Lucernarios" >}}
 {{< /gallery >}}
-
 {{< base/hero-button text="Ver más proyectos" link="proyectos" >}}
-
 <br>
-
 {{</ band >}}
-
 <br>
 
 <!-- Proceso -->
 
 <br>
-
 {{< base/hero-badge >}}
   CÓMO TRABAJAMOS
 {{< /base/hero-badge >}}
-
 {{< base/hero-section >}}
 Un proceso claro, de la primera visita al último remate
 {{< /base/hero-section >}}
-
 <br>
-
 {{< base/feature-grid cols="4" >}}
   {{< base/feature-card
     title="Visita y medición"
@@ -193,31 +160,23 @@ Un proceso claro, de la primera visita al último remate
     subtitle="Retiramos la carpintería antigua si la hay, instalamos y ajustamos. Si surge un problema, lo resolvemos nosotros."
   >}}
 {{< /base/feature-grid >}}
-
 <br>
 
 <!-- Fin -->
 
-{{< band "#8888881a" >}}
-
+{{< band >}}
 <br>
-
 {{< base/hero-container
   image="/images/taller_01.webp"
   imageWidth="400"
 >}}
-
 {{< base/hero-badge >}}
   NOSOTROS
 {{< /base/hero-badge >}}
-
-
 {{< base/hero-headline >}}
   Una carpintería de aluminio de familia, con más de 20 años de oficio
 {{< /base/hero-headline >}}
-
 <br>
-
 {{< base/hero-subtitle >}}
   Llevamos más de dos décadas fabricando y montando ventanas, 
 puertas y cerramientos de aluminio en la Comunidad de Madrid y alrededores.  
@@ -227,30 +186,23 @@ Trabajamos desde hace años con proveedores de perfilería y vidrio
 de confianza y con una cartera de clientes estable: la mayoría repite 
 o llega por recomendación.
 {{< /base/hero-subtitle >}}
-
 {{< /base/hero-container >}}
-
 {{</ band >}}
-
 <br>
 
 <!-- Contacto -->
 
 <br>
-
 {{< base/hero-badge >}}
   CONTACTO
 {{< /base/hero-badge >}}
-
 {{< base/hero-section >}}
 ¿Tenéis una obra o una reforma en mente? Pedid presupuesto sin compromiso
 {{< /base/hero-section >}}
-
 <br>
 Contadnos vuestro proyecto y os preparamos una propuesta a medida.
 <br>
 <br>
-
 {{< icon "phone" >}} +34 666 39 06 57
 <br>
 <br>
@@ -260,5 +212,4 @@ Contadnos vuestro proyecto y os preparamos una propuesta a medida.
 {{< icon "home" >}} Av. de la Industria, 38, Nave 2B, Coslada 28823, Comunidad de Madrid
 <br>
 <br>
-
 {{< base/hero-button text="Escribir por Whatsapp" link="https://wa.me/34666390657" >}}

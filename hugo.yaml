@@ -17,7 +17,7 @@ markup:
 params:
   theme:
     # light | dark | system
-    default: system
+    default: light
     displayToggle: true
   page:
       # full (100%), wide (90rem), normal (1280px)
@@ -41,12 +41,15 @@ menu:
     - name: Nosotros
       url: /
       weight: 1
+    - name: Profesionales
+      pageRef: profesionales
+      weight: 2
     - name: Productos
       pageRef: productos
-      weight: 2
+      weight: 3
     - name: Proyectos
       pageRef: proyectos
-      weight: 3
+      weight: 4
     - name: Contacto
       pageRef: contacto
       weight: 5
